@@ -1,0 +1,32 @@
+name: air_cargo
+description: Manage air waybills and track cargo from booking to delivery.
+publish_to: none
+version: 1.0.0+1
+environment:
+  sdk: ^3.11.4
+
+dependencies:
+  cupertino_icons: 1.0.9
+  flutter:
+    sdk: flutter
+  flutter_riverpod: 3.3.2
+  intl: 0.20.3
+  lottie: 3.7.0
+  lucide_icons_flutter: 4.0.5
+  supabase_flutter: 2.18.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/freighter.png
+    - assets/flight.json
+    - assets/OFL.txt
+  fonts:
+    - family: Inter
+      fonts:
+        - asset: assets/Inter.ttf
